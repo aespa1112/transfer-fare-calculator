@@ -70,7 +70,7 @@ std::vector<TransferRule> defaultRules() {
         rules.push_back(rule);
     }
 
-    // 4. 台南 TRA -> Bus 單向、Bus -> Bus，120 分鐘折 9，年度公告至 2026-12-31。
+    // 4. 台南 TRA -> Bus 單向、Bus -> Bus，120 分鐘折 9，116 年公告至 2027-12-31。
     //    注意：Bus -> TRA 不折（單向）。
     rules.push_back(TransferRule{
         "tainan-tra-bus",
@@ -81,9 +81,9 @@ std::vector<TransferRule> defaultRules() {
         120,
         allCards(9),
         "",
-        "2026-12-31",
-        "https://2384.tainan.gov.tw/newtnbusweb/priceInfo.html?Lang=zh",
-        "台南台鐵轉市區公車單向優惠（年度公告，效期至 2026-12-31）",
+        "2027-12-31",
+        "https://traffic.tainan.gov.tw/PTO/Announcement/trafficcontrolannouncement?id=6bcf1ef7-ab1a-4296-a843-26670252dba1&PageType=1",
+        "台南台鐵轉市區公車單向優惠（116 年公告，效期至 2027-12-31）",
     });
     rules.push_back(TransferRule{
         "tainan-bus-bus",
@@ -94,9 +94,9 @@ std::vector<TransferRule> defaultRules() {
         120,
         allCards(9),
         "",
-        "2026-12-31",
-        "https://2384.tainan.gov.tw/newtnbusweb/priceInfo.html?Lang=zh",
-        "台南市區公車轉乘優惠（年度公告，效期至 2026-12-31）",
+        "2027-12-31",
+        "https://traffic.tainan.gov.tw/PTO/Announcement/trafficcontrolannouncement?id=6bcf1ef7-ab1a-4296-a843-26670252dba1&PageType=1",
+        "台南市區公車轉乘優惠（116 年公告，效期至 2027-12-31）",
     });
 
     // 5. 高雄 YouBike -> MRT 單向折 5（高捷普卡頁面僅述此方向，反向不折）；

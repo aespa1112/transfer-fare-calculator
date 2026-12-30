@@ -138,11 +138,17 @@ void testTainan() {
                               leg(Region::Tainan, Mode::Bus, 18, 10)});
     CHECK(busBus.legs[1].discount == 9);
 
-    // 年度公告效期至 2026-12-31，之後不套用
+    // 116 年公告效期至 2027-12-31：2027 年內仍套用，之後不套用
+    const auto renewed = calc(CardType::Adult,
+                              {leg(Region::Tainan, Mode::TRA, 30),
+                               leg(Region::Tainan, Mode::Bus, 18, 10)},
+                              "2027-06-01");
+    CHECK(renewed.legs[1].discount == 9);
+
     const auto expired = calc(CardType::Adult,
                               {leg(Region::Tainan, Mode::TRA, 30),
                                leg(Region::Tainan, Mode::Bus, 18, 10)},
-                              "2027-01-01");
+                              "2028-01-01");
     CHECK(expired.legs[1].discount == 0);
     CHECK(expired.legs[1].unverified);
 }

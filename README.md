@@ -61,8 +61,8 @@ Windows（MSVC）：`cmake -S . -B build` 後以 Visual Studio 或
 | `taipei-newtaipei-mrt-bus` | 雙北 | 捷運 ↔ 公車（雙向） | 60 分 | 普通 8／學生 6／優待 4 | — | [臺北市政府](https://www.gov.taipei/News_Content.aspx?n=EEC70A4186D4C828&sms=87415A8B9CE81B16&s=368ADCCC65AB0818)、[北捷](https://english.metro.taipei/cp.aspx?n=BECC2E7AC426F659&s=98639C1CC8FAE752) |
 | `taipei-newtaipei-mrt-lrt` | 雙北 | 捷運 ↔ 輕軌（雙向） | 60 分 | 普通／學生 8；優待／敬老／兒童 4 | — | [北捷](https://english.metro.taipei/cp.aspx?n=BECC2E7AC426F659&s=98639C1CC8FAE752) |
 | `taipei-newtaipei-mrt-youbike`、`-bus-youbike`、`-lrt-youbike` | 雙北 | 捷運／公車／輕軌 ↔ 公共自行車（雙向） | 60 分 | 5（不分票種） | — | [臺北市法規](https://laws.gov.taipei/Law/LawSearch/LawPrint/FL088207?type=0&date=20180411) |
-| `tainan-tra-bus` | 臺南 | 台鐵 → 公車（單向，公車 → 台鐵不折） | 120 分 | 9（不分票種） | 至 2026-12-31（年度公告） | [臺南市公車](https://2384.tainan.gov.tw/newtnbusweb/priceInfo.html?Lang=zh) |
-| `tainan-bus-bus` | 臺南 | 公車 → 公車 | 120 分 | 9（不分票種） | 至 2026-12-31（年度公告） | [臺南市公車](https://2384.tainan.gov.tw/newtnbusweb/priceInfo.html?Lang=zh) |
+| `tainan-tra-bus` | 臺南 | 台鐵 → 公車（單向，公車 → 台鐵不折） | 120 分 | 9（不分票種） | 至 2027-12-31（116 年公告） | [臺南市公共運輸處](https://traffic.tainan.gov.tw/PTO/Announcement/trafficcontrolannouncement?id=6bcf1ef7-ab1a-4296-a843-26670252dba1&PageType=1) |
+| `tainan-bus-bus` | 臺南 | 公車 → 公車 | 120 分 | 9（不分票種） | 至 2027-12-31（116 年公告） | [臺南市公共運輸處](https://traffic.tainan.gov.tw/PTO/Announcement/trafficcontrolannouncement?id=6bcf1ef7-ab1a-4296-a843-26670252dba1&PageType=1) |
 | `kaohsiung-youbike-mrt` | 高雄 | 公共自行車 → 捷運（單向，依高捷普卡頁面僅述此方向） | 60 分 | 5（不分票種） | — | [高雄捷運](https://www.krtc.com.tw/Ticket/ticket_more?id=215a6712bfd64bd5af798c0630152ac5) |
 | `kaohsiung-lrt-youbike` | 高雄 | 輕軌 ↔ 公共自行車（雙向） | 60 分 | 5（不分票種） | — | [高雄捷運輕軌](https://www.krtc.com.tw/Ticket/KLRT_ticket_more?id=17d6c6052e1c44829fee85176138f725) |
 | `taoyuan-bus-mrt-citizen` | 桃園 | 市區公車 → 機場捷運（單向，機捷 → 公車不折） | 60 分 | 普通 9／學生 7／兒童 5／敬老 5／優待（愛心）5，**僅限桃園市民卡** | — | [桃園捷運](https://www.tymetro.com.tw/tymetro-new/tw/_images/document/ticketson03/tab05/03.pdf)、[桃園市政府](https://typass.tycg.gov.tw/frequently-question/index?forWhat=transit) |
